@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <id>1</id>
+    <name>Audífonos Bluetooth</name>
+    <price>599</price>
+    <imageUrl>https://m.media-amazon.com/images/I/41mOF2No2ZL._AC_UF894,1000_QL80_.jpg</imageUrl>
+    <category>Audio</category>
+    <description>Audífonos inalámbricos para uso diario.</description>
+    <inStock>true</inStock>
+  </product>
+  <product>
+    <id>2</id>
+    <name>Teclado Mecánico</name>
+    <price>1200</price>
+    <imageUrl>https://ocelot.com.mx/wp-content/uploads/2023/03/sw_fondo_oscuro_ok_tkl2_1_1.jpg</imageUrl>
+    <category>Periféricos</category>
+    <description>Teclado mecánico con switches rojos.</description>
+    <inStock>true</inStock>
+  </product>
+</products>
